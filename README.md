@@ -257,6 +257,8 @@ chown <owner_name> <file_name>
 ```
 
 **Output:**
+<img width="628" height="181" alt="image" src="https://github.com/user-attachments/assets/83d3e8bc-cc72-417a-9bcb-2281aac20838" />
+
 
 
 ### 20. `make` Command
@@ -378,7 +380,7 @@ mail
 ```
 
 **Output:**
-<img width="556" height="76" alt="image" src="https://github.com/user-attachments/assets/ff48bbbd-7e2d-47fa-bfe0-0262135ab366" />
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/b7cccbb8-86fc-4aa2-9369-4fd1547051f0" />
 
 
 
