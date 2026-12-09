@@ -366,7 +366,8 @@ clear
 ```
 
 **Output:**
-<img width="1886" height="590" alt="image" src="https://github.com/user-attachments/assets/16226e98-d806-43f4-9d83-df4c5a22c574" />
+<img width="556" height="76" alt="image" src="https://github.com/user-attachments/assets/f726bad7-cfea-4bbf-9b70-8770fe90f46f" />
+
 
 
 
